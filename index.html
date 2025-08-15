@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KGN Variety Store - Your Neighborhood Grocery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="logo">
+            <h1>K.G.N. <span>VARIETY STORE & ONLINE TICKET BOOKINGS</span></h1>
+            <p>Your one-stop neighborhood grocery</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking" class="btn booking-btn">Book Tickets</a></li>
+                <li class="admin-link">
+                    <a href="admin.html" id="adminLink" class="no-smooth-scroll">
+                        <i class="fas fa-lock"></i> Admin
+                    </a>
+                </li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+    <section class="hero" id="home">
+    <div class="hero-carousel">
+        <!-- Slide 1 (Existing Hero Content) -->
+        <div class="carousel-slide active">
+            <div class="hero-content">
+                <h2>Welcome to KGN Variety Store</h2>
+                <p>Quality products at affordable prices</p>
+                <a href="products" class="btn">Explore Products</a>
+            </div>
+        </div>
+        
+        <!-- Slide 2 (Ticket Booking) -->
+        <div class="carousel-slide">
+            <div class="hero-content">
+                <h2>Online Ticket Booking</h2>
+                <p>Book your tickets anytime, anywhere</p>
+                <a href="booking" class="btn">Book Now</a>
+            </div>
+        </div>
+        
+        <!-- Slide 3 (Optional Third Slide) -->
+        <div class="carousel-slide">
+            <div class="hero-content">
+                <h2>Special Offers</h2>
+                <p>Exclusive discounts for online bookings</p>
+                <a href="#offers" class="btn">View Offers</a>
+            </div>
+        </div>
+        
+        <!-- Carousel Controls -->
+        <button class="carousel-control prev" aria-label="Previous slide">&#10094;</button>
+        <button class="carousel-control next" aria-label="Next slide">&#10095;</button>
+        
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+            <span class="indicator active"></span>
+            <span class="indicator"></span>
+            <span class="indicator"></span>
+        </div>
+    </div>
+</section>
+    <section class="features">
+        <div class="container">
+            <div class="feature-box">
+                <i class="fas fa-tags"></i>
+                <h3>Best Prices</h3>
+                <p>Competitive pricing on all our products</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-star"></i>
+                <h3>Quality Goods</h3>
+                <p>Only the best quality products</p>
+            </div>
+            <div class="feature-box">
+                <i class="fas fa-smile"></i>
+                <h3>Friendly Service</h3>
+                <p>Personalized customer service</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Items</button>
+                <button class="category-btn" data-category="groceries">Groceries</button>
+                <button class="category-btn" data-category="snacks">Snacks</button>
+                <button class="category-btn" data-category="beverages">Beverages</button>
+                <button class="category-btn" data-category="household">Household</button>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About Our Store</h2>
+                <p>KGN Variety Store has been serving the community with quality grocery items and household essentials at affordable prices. Our mission is to provide convenient access to daily necessities with friendly service.</p>
+                <p>Owned and managed by SK Juned, we take pride in being your neighborhood grocery store that cares about our customers.</p>
+                <div class="owner-info">
+    <div class="owner-img">
+        <img src="junedmama.jpg" alt="SK Juned - Owner">
+    </div>
+    <div class="owner-details">
+        <h3>SK Juned</h3>
+        <p>Owner & Manager</p>
+    </div>
+</div>
+            </div>
+            <div class="store-hours">
+                <h3>Store Hours</h3>
+                <ul>
+                    <li><span>Monday - Friday:</span> 8:00 AM - 9:00 PM</li>
+                    <li><span>Saturday:</span> 8:00 AM - 10:00 PM</li>
+                    <li><span>Sunday:</span> 9:00 AM - 8:00 PM</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial active">
+                    <p>"KGN Variety Store has everything I need at great prices. The owner is always friendly and helpful."</p>
+                    <div class="customer">- NiswaXPapuna</div>
+                </div>
+                <div class="testimonial">
+                    <p>"I've been shopping here for years. Best grocery store in the neighborhood!"</p>
+                    <div class="customer">- Nayo</div>
+                </div>
+                <div class="testimonial">
+                    <p>"Convenient location and they always have fresh products. Highly recommend!"</p>
+                    <div class="customer">- Riyaz</div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Jamdhar, Bhagabatpur, Odisha 754250</p>
+                    <p><i class="fas fa-phone"></i> +91 7327098387</p>
+                    <p><i class="fas fa-envelope"></i>kgnvarietystore@gmail.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/junedshek001?igsh=MXBnd2I4dzIwdGFmag=="><i class="fab fa-instagram"></i></a>
+                        <a href="+91 7327098387"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+<section class="booking" id="booking">
+    <div class="container">
+        <h2 class="section-title">Online Ticket Booking</h2>
+        <div class="booking-container">
+            <div class="booking-info">
+                <h3>Book Your Tickets Online</h3>
+                <p>Skip the queue and reserve your tickets in advance for a hassle-free shopping experience.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Fast and convenient</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-ticket-alt"></i>
+                        <span>Instant confirmation</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-percentage"></i>
+                        <span>Special online discounts</span>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-form">
+                <form id="ticketForm">
+                    <div class="form-group">
+                        <label for="ticketType">Ticket Type</label>
+                        <select id="ticketType" required>
+                            <option value="">Select ticket type</option>
+                            <option value="general">General Admission</option>
+                            <option value="priority">Priority Shopping</option>
+                            <option value="vip">VIP Experience</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingDate">Date</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingTime">Time Slot</label>
+                        <select id="bookingTime" required>
+                            <option value="">Select time slot</option>
+                            <option value="morning">Morning (9AM - 12PM)</option>
+                            <option value="afternoon">Afternoon (12PM - 3PM)</option>
+                            <option value="evening">Evening (3PM - 6PM)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ticketQuantity">Number of Tickets</label>
+                        <input type="number" id="ticketQuantity" min="1" max="10" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerEmail">Email</label>
+                        <input type="email" id="customerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" required>
+                    </div>
+                    <button type="submit" class="btn">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Confirmation Modal -->
+<div class="modal" id="bookingModal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="booking-confirmation">
+            <div class="confirmation-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Booking Confirmed!</h3>
+            <div class="confirmation-details">
+                <p><strong>Booking ID:</strong> <span id="confirmationId"></span></p>
+                <p><strong>Ticket Type:</strong> <span id="confirmationType"></span></p>
+                <p><strong>Date:</strong> <span id="confirmationDate"></span></p>
+                <p><strong>Time Slot:</strong> <span id="confirmationTime"></span></p>
+                <p><strong>Tickets:</strong> <span id="confirmationQuantity"></span></p>
+            </div>
+            <p>We've sent the booking details to your email.</p>
+            <button class="btn" id="printTicket">Print Ticket</button>
+        </div>
+    </div>
+</div>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>K.G.N. VARIETY STORE</h3>
+                    <p>Your trusted neighborhood grocery store</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i>Jamdhar, Bhagabatpur, Odisha 754250</p>
+                    <p><i class="fas fa-phone"></i> +91 7327098387</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 KGN Variety Store. All Rights Reserved.</p>
+                <p>Designed with ❤️ for SK Juned</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
